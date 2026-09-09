@@ -1,5 +1,5 @@
-Te propongo este texto como sección de la wiki interna del proyecto, ya redactado para que sirva como definición funcional y criterio de diseño de Academia.
 Academia: procedimiento de enseñanza y entrenamiento del Dependiente
+
 Objetivo
 Academia es el sistema de formación del Dependiente. Su función no es limitarse a comprobar si el buscador responde correctamente, sino enseñarle previamente el conocimiento del catálogo y comprobar que ha aprendido a utilizarlo antes de que esas consultas lleguen de clientes reales.
 El principio del sistema es:
