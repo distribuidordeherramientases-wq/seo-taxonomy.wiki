@@ -32,3 +32,14 @@
 - [[Procesos y workers|Procesos-y-workers]]
 
 **Versión documentada:** 2.3.7
+
+<!-- SEO-TAXONOMY-MANUAL-START -->
+## Manual de usuario
+
+La introducción y el esquema general explican qué es SEO Taxonomy. Para el uso operativo del plugin consulta:
+
+- [[Manual de usuario]]
+- [[Conexiones y credenciales]]
+
+El manual describe pantallas, pestañas, botones, filtros, casillas, estados y el efecto de las acciones visibles para el usuario.
+<!-- SEO-TAXONOMY-MANUAL-END -->
