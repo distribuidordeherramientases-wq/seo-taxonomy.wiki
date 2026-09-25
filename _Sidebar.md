@@ -19,5 +19,6 @@
   - [[Comentarista|Comentarista]]
   - [[Auditor|Auditor]]
   - [[Solucionador|Solucionador]]
+- [[Conexiones y credenciales|Conexiones-y-credenciales]]
 - [[Arquitectura y conceptos|Arquitectura-y-conceptos]]
 - [[Procesos y workers|Procesos-y-workers]]

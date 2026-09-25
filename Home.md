@@ -36,10 +36,11 @@
 <!-- SEO-TAXONOMY-MANUAL-START -->
 ## Manual de usuario
 
-La introducción y el esquema general explican qué es SEO Taxonomy. Para el uso operativo del plugin consulta:
+La Wiki combina una introducción conceptual con un manual operativo actualizado desde la rama `staging`.
 
-- [[Manual de usuario]]
+- [[Manual de uso]]
 - [[Conexiones y credenciales]]
+- [[Manual de usuario|Manual-de-usuario]]
 
-El manual describe pantallas, pestañas, botones, filtros, casillas, estados y el efecto de las acciones visibles para el usuario.
+Las páginas de Productos, Categorías, Etiquetas, Páginas, Entradas, Imágenes, Informes y Herramientas incluyen ahora un bloque **Manual operativo** con pestañas, botones, filtros, casillas y efectos de las acciones.
 <!-- SEO-TAXONOMY-MANUAL-END -->
