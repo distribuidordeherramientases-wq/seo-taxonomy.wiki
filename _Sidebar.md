@@ -21,5 +21,6 @@
   - [[Solucionador|Solucionador]]
 - [[Conexiones y credenciales|Conexiones-y-credenciales]]
 - [[Marketing]]
+- [[Versiones y publicación|Versiones-y-publicacion]]
 - [[Arquitectura y conceptos|Arquitectura-y-conceptos]]
 - [[Procesos y workers|Procesos-y-workers]]
