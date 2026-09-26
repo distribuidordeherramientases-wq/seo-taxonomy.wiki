@@ -27,59 +27,109 @@ Las categorías no son solo carpetas de WooCommerce: también son nodos SEO y se
 
 Ruta: **SEO Taxonomy → Categorías**
 
-## Pestañas actuales
+## Pestañas
 
-- **Categorías**
-- **Informe categorías**
-- **Reasignación de Categorías**
-- **Informes Google**
-- **Inventario**
-- **Tabla catálogo**
+- Categorías
+- Informe categorías
+- Reasignación de Categorías
+- Informes Google
+- Inventario
+- Tabla catálogo
 
 ## Categorías
 
-Es la pantalla principal de mantenimiento de categorías WooCommerce.
-
-Incluye la creación de nuevas categorías y la relación con la arquitectura SEO.
-
 ### Crear nueva categoría
 
-La interfaz permite trabajar con la jerarquía:
+Campos visibles:
 
-1. Cluster
-2. Hub primario
-3. Hub secundario
-4. Categoría destino
+- **Nombre**: nombre de la categoría.
+- **Excerpt SEO**: resumen corto.
+- **Descripción**: contenido SEO largo.
+- **Etiquetas SEO**: términos de apoyo.
+- **Ámbito**: clasificación de uso.
+- **Crear categoría** [Guarda]: da de alta la categoría con los datos indicados.
 
-**[Guarda]** La creación o asignación incorpora la categoría a la estructura elegida.
+La caja **Guía para crear nuevas categorías SEO** es ayuda contextual; abrirla no modifica datos.
 
-Antes de crear una categoría nueva se debe comprobar que no existe otra categoría que cubra la misma intención.
+### Edición de cada categoría
+
+Cada tarjeta muestra la URL actual, Cluster, Hub primario, Hub secundario, ID y productos asociados.
+
+Controles:
+
+- **Grabar esta categoría** [Guarda]: guarda la tarjeta actual.
+- **Slug**: permite editar la parte de URL.
+- **Modificar slug** [Modifica][Producción]: pide confirmación y crea una redirección 301 desde la URL anterior.
+- **Ver productos** [Consulta]: abre el listado de productos asociados.
+- **Nombre de la Categoría** [Guarda].
+- **Excerpt SEO** [Guarda].
+- **Etiquetas SEO** [Guarda].
+- **Descripción (Contenido SEO)** [Guarda].
+
+### Eliminar categoría con destino
+
+La zona de eliminación obliga a elegir un destino mediante la cascada:
+
+1. Clusters
+2. Hubs Primarios
+3. Hubs Secundarios
+4. Categoría Destino
+
+**Enlace Destino de Redirección** muestra la URL resultante antes de habilitar la acción.
+
+**Eliminar Categoría** [Elimina][Producción] solo se habilita con un destino válido. La operación debe revisarse porque afecta a la taxonomía pública y a la redirección.
+
+**Guardar todos los cambios** [Guarda] persiste las ediciones realizadas en las tarjetas.
 
 ## Informe categorías
 
-Presenta controles y métricas para revisar la calidad y cobertura de las categorías.
+Informe estructural de categorías. Sirve para localizar carencias, relaciones incoherentes y cobertura. Las señales del informe son diagnósticos; una corrección debe revisarse antes de aplicarla.
 
 ## Reasignación de Categorías
 
-Permite mover categorías entre nodos estructurales.
+Tabla:
 
-**[Modifica]** Puede alterar navegación, relaciones internas y arquitectura SEO.
+- Categoría.
+- Hub Actual.
+- **Reasignar a…**: selector de nuevo Hub secundario.
+- **Modificar** [Modifica]: mueve la relación estructural de esa categoría.
+
+## Informes Google
+
+Muestra el informe Google específico de categorías y permite revisar visibilidad y señales de rendimiento disponibles para cada categoría.
 
 ## Inventario
 
-Incluye filtros como:
+El inventario editorial por categoría puede mostrar:
 
-- búsqueda de categoría, producto o SKU;
-- estado;
-- orden;
-- filas por página.
+- Categoría;
+- Jerarquía superior;
+- Vocabulary / etiquetas;
+- FAQs;
+- Posts;
+- Landings;
+- Productos;
+- Carga URL.
 
-La tabla distingue productos reales, publicados, no publicados y el contador de WooCommerce.
+**Ordenar inventario** y **Ordenar** cambian la vista [Consulta].
 
 ## Tabla catálogo
 
-Vista orientada a revisar el catálogo distribuido por categorías.
+Título: **Inventario real categorías ↔ productos**.
 
----
+Botón **Descargar JSON** [Exporta] genera el inventario.
+
+KPIs visibles incluyen categorías, categorías con productos, vacías, productos reales, publicados, sin categoría, asignaciones, multicategoría, categorías por producto y descuadres WooCommerce.
+
+Filtros:
+
+- Buscar categoría / producto / SKU.
+- Estado: Todas / Con productos / Vacías.
+- Orden: más o menos productos, más publicados, nombre A-Z o Z-A.
+- Por página: 25/50/100.
+- **Aplicar** [Consulta].
+- **Limpiar** [Consulta].
+
+Tabla: Categoría, Ruta, Reales, Publicados, No publicados, Contador Woo y Productos asignados directamente. Los enlaces **Editor SEO**, **Editar WC** y **Ver** llevan a las vistas correspondientes.
 
 <!-- SEO-TAXONOMY-MANUAL:Categorias:END -->

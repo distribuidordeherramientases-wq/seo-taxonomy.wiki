@@ -23,57 +23,143 @@ Existe una zona peligrosa para borrar conocimiento derivado; el catálogo canón
 
 Ruta: **SEO Taxonomy → Dependiente**
 
-Dependiente es el buscador guiado y comparador orientado al frontal de la tienda.
+## Pestañas
 
-## Configuración y estado
+- Configuración
+- Informe
+- Aprendizaje
+- Academia
+- Intérprete
+- Conocimiento
+- Auditor
 
-La pantalla incluye:
+## Configuración
 
-- Estado del catálogo
-- Configuración del piloto
-- Resultados por página
-- Tarjetas visuales por bloque
-- Correo para consultas no resueltas
-- Imágenes de las cuatro acciones
-- Metadatos comerciales adicionales
-- Página pública
-- Imágenes de navegación
-- Fuentes de datos detectadas
-- Lógica del Dependiente
+### Estado del catálogo
 
-## Controles de índice
+- **Reindexar catálogo completo** [Proceso]: reconstruye el índice derivado usado por Dependiente.
+- **Vaciar índice** [Elimina]: elimina el índice, no los productos WooCommerce.
 
-- **Reindexar catálogo completo** — **[Proceso]** reconstruye el índice.
-- **Vaciar índice** — **[Elimina]** el índice de búsqueda; no equivale a borrar productos WooCommerce.
+### Configuración del piloto
+
+Campos:
+
+- Resultados por página.
+- Tarjetas visuales por bloque.
+- Correo para consultas no resueltas.
+- Metadatos comerciales adicionales.
+- Página pública.
+
+Imágenes de las cuatro acciones:
+
+- Arreglar o hacer algo.
+- Buscar un producto.
+- Elegir una herramienta.
+- Comparar opciones.
+
+Para cada imagen pueden aparecer:
+
+- **Elegir en Medios** [Guarda].
+- **Usar imagen incluida** [Guarda].
+
+**Guardar configuración** [Guarda] persiste los ajustes del piloto.
+
+La pantalla también muestra Imágenes de navegación, Fuentes de datos detectadas y Lógica del Dependiente.
+
+### Zona peligrosa
+
+**Borrar conocimiento del Dependiente** [Elimina] reinicia conocimiento aprendido. Exige la confirmación:
+
+- checkbox **Sí, borrar el conocimiento y empezar desde cero**.
+- **Cancelar**: abandona la operación.
+
+## Informe
+
+Permite cambiar el periodo mediante los botones disponibles y descargar **Informe JSON** [Exporta].
+
+Bloques visibles:
+
+- Consultas más repetidas.
+- Intenciones detectadas.
+- Objetos detectados.
+- Contextos detectados.
+- Estrategias de búsqueda.
+- Términos todavía no resueltos.
+- Vigilancia de cobertura de catálogo.
+- Productos que más está ofreciendo Dependiente.
+- Estado de la semántica.
+- Qué busca la gente y qué le ofrecemos.
 
 ## Aprendizaje
 
-La pantalla permite revisar:
+Secciones:
 
-- términos todavía no resueltos;
-- vigilancia de cobertura;
-- productos ofrecidos con mayor frecuencia;
-- estado de semántica;
-- consultas e interpretación;
-- candidatos de aprendizaje;
-- aprendizajes activos;
-- rechazados.
+- Candidatos pendientes.
+- Aprendizajes activos.
+- Rechazados.
 
 Acciones:
 
-- **Aprobar** — **[Guarda]** el aprendizaje aceptado.
-- **Rechazar** — **[Guarda]** la decisión de no utilizar el candidato.
+- **Aprobar** [Guarda]: incorpora el candidato al conocimiento activo.
+- **Rechazar** [Guarda]: lo marca como no aceptado.
 
-## Zona peligrosa
+## Academia
 
-**Borrar conocimiento del Dependiente** reinicia el conocimiento aprendido.
+Pantalla **Academia del Dependiente**.
 
-La pantalla exige confirmación explícita mediante la casilla:
+Controles:
 
-**Sí, borrar el conocimiento y empezar desde cero**
+- **Descargar curso completo (JSON)** [Exporta].
+- **Descargar progreso** [Exporta].
+- **Descargar informe completo** [Exporta].
 
-Esta acción no debe utilizarse como solución rutinaria a un problema de búsqueda.
+### Laboratorio de preguntas
 
----
+Cuando está habilitado:
+
+- campo **Preguntas**.
+- **O cargar archivo**.
+- selector **Modo por defecto**.
+- **Preparar nuevo lote** [Proceso].
+- **Descargar resultados JSON** [Exporta].
+- tabla Pregunta / Estado / Respuesta.
+
+También muestra Modo de formación, Progreso, Informe completo y tabla Módulo / Pregunta / Evaluación / Respuesta.
+
+## Intérprete
+
+- **Probar una pregunta** [Consulta]: ejecuta una prueba puntual.
+- bloque **Lingüista · formación del Intérprete**.
+- **Pausar formación** [Proceso].
+- **Reanudar formación** [Proceso].
+- **Iniciar formación Lingüista** [Proceso].
+- **Reentrenar desde L1** [Proceso].
+- tabla Lección / Estado / Progreso / Aprendido-revisado / Acción.
+- **Reentrenar desde aquí** [Proceso] para una lección concreta.
+
+## Conocimiento
+
+- **Exportar conocimiento** [Exporta].
+- **Importar y fusionar conocimiento** [Modifica].
+- checkbox obligatorio **Confirmo que quiero fusionar este conocimiento con el cerebro local**.
+- secciones informativas: Cómo se protege producción, Identidad del cerebro y Reglas excluidas del paquete.
+
+## Auditor
+
+La pestaña separa dos auditorías.
+
+### Auditoría de catálogo
+
+- **Auditar catálogo / Repetir auditoría de catálogo** [Proceso].
+- **Descargar JSON catálogo** [Exporta].
+- revisa fuente canónica, índice derivado, productos, categorías, Vocabulary, FAQs y arquitectura.
+
+### Auditoría Academia / Estudiante
+
+- **Auditar Academia / Repetir auditoría de Academia** [Proceso].
+- **Descargar JSON Academia** [Exporta].
+- revisa lecciones, runs, promoción de reglas, snapshots y estado del aprendizaje.
+
+Las tablas de hallazgos contienen evidencia y recomendación de revisión; no son órdenes automáticas de cambio.
 
 <!-- SEO-TAXONOMY-MANUAL:Dependiente:END -->

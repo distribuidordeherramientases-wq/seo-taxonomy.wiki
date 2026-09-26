@@ -27,32 +27,48 @@ Ruta: **SEO Taxonomy → Imágenes**
 
 ## Inventario
 
-Muestra formatos de Media local y el inventario externo por proveedor.
+Muestra:
 
-Incluye datos de proveedor, número de imágenes, productos, promedio y referencias sin product_id.
+- formatos existentes en Media local;
+- imágenes externas agrupadas por proveedor;
+- Media local.
+
+Las tablas permiten conocer proveedor, número de imágenes, productos, promedio, referencias sin product_id, ID de medio, nombre, tamaño y URL según la sección.
 
 ## Anomalías
 
-Permite localizar, entre otros:
+### Productos con pocas imágenes externas
 
-- productos con pocas imágenes externas;
-- imágenes externas sin producto;
-- referencias de Media inexistentes;
+- **Proveedor**: limita el análisis.
+- **Marcar si tiene menos de**: umbral de imágenes.
+- **Aplicar** [Consulta].
+
+Tabla: Proveedor, Producto, SKU, Imágenes y Ver.
+
+### Otras anomalías
+
+- Imágenes externas sin producto.
+- Productos sin imagen utilizable.
+- Referencias de Media que ya no existen.
 - Media local sin referencias.
+
+Los botones de cada bloque actúan sobre la anomalía indicada. Antes de eliminar una referencia o un medio, comprobar que no exista un uso válido fuera del inventario detectado.
 
 ## Asignación
 
-Controles principales:
+- **Asignar automáticamente hasta 25** [Modifica]: intenta asociar candidatos relacionados en un lote limitado.
+- tabla Elemento / Candidatos relacionados.
+- **Asignación manual**: permite elegir un elemento concreto.
+- **Subir y asignar** [Guarda]: incorpora el archivo y crea la relación.
 
-- **Asignar automáticamente hasta 25** — **[Modifica]**.
-- **Subir y asignar** — **[Guarda]** una imagen y la relaciona con el elemento seleccionado.
+## Errores
+
+Ejecuta el escáner técnico del ámbito imágenes.
 
 ## Liberar espacio
 
-Las operaciones de eliminación deben comprobar que el recurso no tiene referencias activas.
+Lista Media local sin referencias y permite marcar elementos.
 
-**Eliminar seleccionadas sin uso** — **[Elimina]**.
-
----
+**Eliminar seleccionadas sin uso** [Elimina] borra los medios seleccionados que la pantalla considera sin uso. Es una acción destructiva.
 
 <!-- SEO-TAXONOMY-MANUAL:Imagenes:END -->

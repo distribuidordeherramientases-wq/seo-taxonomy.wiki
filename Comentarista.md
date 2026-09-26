@@ -10,42 +10,21 @@ La interfaz administrativa no realiza scraping por sí misma.
 
 ## Manual operativo
 
-Comentarista gestiona comentarios, vídeos, publicaciones sociales y enlaces externos asociados a productos.
-
-El módulo administrativo no realiza scraping.
-
 ## Pestañas
+**Registros**, **Cobertura**, **Importar / Exportar**, **JSON**.
 
-- Registros
-- Cobertura
-- Importar / Exportar
-- JSON
+## Registros
+Campos Producto, Tipo, Plataforma, Fuente, URL origen, ID externo, Título, Autor, URL autor, Fecha original, Fecha captura, Contenido capturado, Resumen editorial, Valoración/escala, URL embed, Miniatura, Estado y Orden.
 
-## Registro
+**Guardar / Actualizar**, **Cancelar**; listado con **Editar** y **Eliminar** con confirmación.
 
-Campos visibles:
+## Cobertura
+KPIs y segmentos Todos / Sin evidencias / 1-4 / 5-10 / >10. Filtros Buscar producto y Categoría, **Filtrar** / **Limpiar**. Tabla con **Gestionar** y **Producto**.
 
-- Producto
-- Tipo
-- Plataforma
-- Fuente
-- URL de origen
-- ID externo
-- Título externo
-- Autor
-- URL autor
-- Fecha original
-- Fecha captura
-- Contenido capturado
-- Resumen editorial
-- Valoración
-- URL embed
-- Miniatura
-- Estado
-- Orden
+## Importar / Exportar
+**Exportar Comentarista**, selector CSV, **Importar Comentarista**.
 
-Los campos de origen deben conservar trazabilidad suficiente para poder comprobar de dónde procede cada contenido externo.
-
----
+## JSON
+ID de producto opcional, **Consultar**, **Ver global**, **Descargar JSON** y salida de solo lectura.
 
 <!-- SEO-TAXONOMY-MANUAL:Comentarista:END -->

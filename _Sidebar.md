@@ -24,3 +24,24 @@
 - [[Versiones y publicación|Versiones-y-publicacion]]
 - [[Arquitectura y conceptos|Arquitectura-y-conceptos]]
 - [[Procesos y workers|Procesos-y-workers]]
+
+<!-- SEO-TAXONOMY-SIDEBAR-MANUAL:START -->
+### Manual operativo
+- [[Manual de usuario|Manual-de-usuario]]
+- [[Productos|Productos]]
+- [[Categorías|Categorias]]
+- [[Etiquetas y vocabulario|Etiquetas-y-vocabulario]]
+- [[Páginas|Paginas]]
+- [[Entradas|Entradas]]
+- [[Imágenes|Imagenes]]
+- [[Informes|Informes]]
+- [[Dependiente|Dependiente]]
+- [[Herramientas|Herramientas]]
+  - [[Marketing|Marketing]]
+  - [[Import / Export|Import-Export]]
+  - [[Facturas y presupuestos|Facturas-y-presupuestos]]
+  - [[Solucionador|Solucionador]]
+  - [[Ojeador|Ojeador]]
+- [[Comentarista|Comentarista]]
+- [[Conexiones y credenciales|Conexiones-y-credenciales]]
+<!-- SEO-TAXONOMY-SIDEBAR-MANUAL:END -->

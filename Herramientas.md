@@ -28,376 +28,145 @@ Los módulos independientes pueden añadir tarjetas adicionales.
 
 Ruta: **SEO Taxonomy → Herramientas**
 
-Herramientas presenta accesos a módulos avanzados.
+Esta pantalla es un lanzador. El botón **Abrir** de cada tarjeta solo navega al módulo y no ejecuta cambios.
 
-## 12.1 Taxonomy
+## Tarjetas visibles
 
-Pestañas:
+| Herramienta | Finalidad |
+|---|---|
+| Taxonomy | Arquitectura SEO y relaciones estructurales |
+| Templates | Plantillas, asignación, disponibilidad y PRO → STAGING |
+| Search | Buscador, campos, filtros y estadísticas |
+| Redirects | Redirecciones, importación/exportación y diagnóstico |
+| Marketing | Campañas, identidad, redes, sitemaps y estilo |
+| Data Table | Exploración de tablas, backups y rollback |
+| Clean DB | Auditoría, reparación y limpieza controlada |
+| Import / Export | Importaciones, proveedores, catálogos y colas |
+| Procesos | Estado, velocidad y workers |
+| Logística | Pedidos/proveedores y transporte |
+| Conexiones con proveedores | Credenciales e integraciones externas |
+| FAQs | Gestión, cobertura y calidad de FAQs |
+| Estado del servidor | Servidor, WordPress, MySQL, seguridad y logs |
+| Plugin Validation | Validación interna del plugin |
+| Menu Manager | Generación y sincronización del menú SEO |
+| Facturas y presupuestos | Documentos PDF conectados a WooCommerce |
+| Solucionador | Propuestas editoriales a partir de señales |
+| Ojeador | Mercado por categorías en Google Shopping |
 
-- Gestión SEO
-- Taxonomía
-- Semántica
+## Taxonomy
 
-Gestiona clusters, hubs, relaciones y reasignación estructural.
+Pestañas: **Gestión SEO**, **Taxonomía** y **Semántica**.
 
-La tabla de reasignación permite cambiar el Hub actual de una categoría.
+### Gestión SEO
+Cada Cluster permite **Toggle**, **Guardar cambios**, **Eliminar** y seleccionar mediante checkboxes sus Hubs primarios. Los Hubs primarios permiten Toggle, Guardar, Eliminar y seleccionar Hubs secundarios. Los Hubs secundarios permiten Toggle, Guardar, Eliminar, buscar categorías disponibles y marcarlas mediante checkboxes.
 
-**Modificar** — **[Modifica]** la posición de la categoría dentro de la arquitectura.
+En **Reasignación de Categorías**, el selector **Reasignar a…** elige el nuevo Hub secundario y **Modificar** [Modifica] cambia la relación.
 
-## 12.2 Templates
+### Taxonomía
+Vista jerárquica de lectura para comprobar el árbol efectivo.
 
-Pestañas:
+### Semántica
+Abre la pantalla canónica de Etiquetas/Vocabulary.
 
-- Asignación a páginas
-- Archivos de plantilla
-- Disponibilidad y activación
-- PRO → STAGING
+## Templates
 
-Controles destacados:
+Pestañas: **Asignación a páginas**, **Archivos de plantilla**, **Disponibilidad y activación**, **PRO → STAGING**.
 
-- **Activar plantilla específica para teléfono y ordenador** — **[Guarda]**
-- **Guardar modo por dispositivo** — **[Guarda]**
-- **Guardar asignaciones y modo de renderizado** — **[Guarda]**
-- **Subir y registrar principal** — **[Guarda]**
-- **Registrar archivo principal** — **[Guarda]**
-- **Guardar disponibilidad y activación** — **[Guarda]**
-- **Copiar PRO → STAGING** — **[Modifica]**
+- **Activar plantilla específica para teléfono y ordenador**: usa variantes por dispositivo cuando existen.
+- checkboxes de páginas asignadas/disponibles.
+- **Guardar asignaciones y modo de renderizado** [Guarda].
+- **Buscar plantilla** [Consulta].
+- **Reemplazar principal y crear backup / Crear principal faltante** [Modifica].
+- **Reemplazar secundaria y crear backup / Crear secundaria** [Modifica].
+- **Subir y registrar principal** [Guarda].
+- **Registrar archivo principal** [Guarda].
+- Campos: Clave única, Nombre visible, Archivo y Tipo inicial.
+- Tabla de disponibilidad: Orden, Plantilla, Archivo, Tipo, Modo, Usable, Activa, Asignable, Descripción.
+- checkboxes **Usable**, **Activa** y **Asignable**.
+- **Guardar disponibilidad y activación** [Guarda].
+- En PRO → STAGING: **Copiar ahora**, checkbox de confirmación y **Copiar PRO → STAGING** [Modifica]. Esta operación está destinada a STAGING.
 
-La sincronización PRO → STAGING exige confirmación y puede reemplazar el registro de plantillas del entorno destino.
+## Search
 
-## 12.3 Search
+Pestañas: **General**, **Campos de búsqueda**, **Resultados y filtros**, **Búsqueda con filtros**, **Estadísticas**.
 
-Configura el buscador del sitio.
+### General
+Resultados por página, Página de resultados, Parámetro de URL, checkbox **Activar sugerencias mientras se escribe**, mínimo de caracteres, número de sugerencias, checkbox **Activar coincidencias aproximadas**, límite fuzzy, Sinónimos y checkbox **Registrar términos y número de resultados**. El botón estándar **Guardar cambios** persiste la configuración.
 
-Entre los campos detectados se encuentran:
+### Campos de búsqueda
+Checkboxes: Título, Descripción, SKU, Categorías, Vocabulario canónico y Atributos. Campo **Metadatos personalizados** para claves separadas por comas.
 
-- resultados por página;
-- página de resultados;
-- parámetro de consulta;
-- mínimo de caracteres de autocompletado;
-- límite de autocompletado;
-- límite de búsqueda fuzzy;
-- sinónimos;
-- claves meta adicionales;
-- layout predeterminado;
-- columnas del grid;
-- taxonomía de marca;
-- texto para resultados vacíos.
+### Resultados y filtros
+Checkboxes de tarjeta: imagen, precio, disponibilidad, SKU, categorías y descripción corta. Selector Cuadrícula/Lista, número de columnas y checkboxes de filtros de categoría, marca, atributos, precio y disponibilidad. Campos Taxonomía de marca y Mensaje sin resultados.
 
-Los cambios son **[Guarda]** configuración del buscador.
+### Búsqueda con filtros
+Checkbox **Activar filtros semánticos canónicos**; checkboxes ROL, TIPO, APLICACIÓN, PLATAFORMA y SUBTIPO; checkboxes **Mostrar cantidad** y **Aplicar automáticamente**. Muestra el shortcode `[advanced_search]` y una vista previa.
 
-## 12.4 Redirects
+### Estadísticas
+KPIs de 30 días, tablas Más buscado/Sin resultados y **Eliminar historial** [Elimina] con confirmación.
 
-Gestor de redirecciones.
+## Redirects
 
-Campos de alta:
+Bloque **Exportar / importar / analizar**, botón **Importar solo nuevas**, listado **Requieren revisión** y alta manual con URL origen, URL destino y Tipo. El buscador filtra la tabla ID, Origen, Destino, Diagnóstico, Tipo, Hits, Último uso y Acciones.
 
-- URL origen
-- URL destino
-- Tipo
+## Data Table
 
-Incluye búsqueda, diagnóstico, hits, último uso y acciones.
+Pestañas: **Resumen**, **Explorar tablas**, **Exportar / Backup**, **Operaciones**.
 
-Funciones:
+En Explorar: Tabla, Buscar en toda la tabla, Columna, Valor, Filas y **Aplicar**. En Exportar: CSV/SQL por tabla y Backup completo. En Operaciones: Buscar, Estado, Módulo, Riesgo, **Filtrar**, detalle de operación y **Revertir** [Modifica] cuando existe rollback.
 
-- importar;
-- exportar;
-- analizar;
-- importar solo nuevas;
-- revisar registros señalados;
-- añadir nueva redirección.
+## Clean DB
 
-Una redirección debe apuntar a un destino semánticamente válido. Evitar cadenas y destinos artificiales.
+Pestañas: **Errores en datos**, **Limpieza BBDD**, **Exportar BBDD**.
 
-## 12.5 Marketing
+Errores en datos revisa relaciones SEO, nodos sin objeto activo, duplicados, múltiples ámbitos, jerarquía de categorías y restablecimiento manual. El restablecimiento pide ID del objeto y Rol SEO; **Restablecer objeto SEO** modifica el registro.
 
-Ruta: **SEO Taxonomy → Herramientas → Marketing**
+Limpieza BBDD lista acción, encontrados y riesgo. Exportar BBDD ofrece **Backup completo de WordPress** y **Backup solo SEO System**.
 
-Marketing agrupa la gestión comercial del sitio. Las pestañas dependen de los módulos activos, pero actualmente incluye, entre otras, **Campañas**, **Redes sociales / Programador** y opciones de estilo visual.
+## Procesos
 
-Consultar también la página específica [Marketing](MARKETING.md).
+Pestañas base: **Procesos** y **Gestor de workers**.
 
-### Campañas
+En Procesos: **Actualizar ahora**, monitor en tiempo real y tabla Proceso / Estado / Velocidad-respuesta / Regulador-carga / Detalle.
 
-Ruta: **SEO Taxonomy → Herramientas → Marketing → Campañas**
+La sección Control de velocidad muestra, según proceso, lote mínimo/inicial/máximo, tiempos objetivo/crítico, multiplicadores, memoria/CPU preventiva y crítica, pausas, workers y p95. **Guardar velocidades** guarda; **Restaurar valores originales** restablece.
 
-La pantalla organiza las campañas en cuatro grupos:
+Gestor de workers: checkbox **Gestor activo**; frecuencia, ventana y espera de reintento; checkboxes para Import/Export, Inventarios comerciales, Importación proveedores, Academia, Lingüista, Clasificador, Clonador para Academia, WP-Cron de respaldo y Registrar cada ciclo. Botones **Guardar configuración**, **Activar gestor**, **Reiniciar gestor**, **Comprobar procesos ahora**, **Detener gestor** y **Vaciar log**.
 
-- **En curso**
-- **Próximas**
-- **Finalizadas**
-- **Deshabilitadas**
+## Logística
 
-Cada tarjeta muestra nombre, edición, periodo, número de productos, tipo de campaña y recurrencia.
+Pestañas: **Gestión de pedidos** y **Transporte**.
 
-#### Nueva campaña
+Gestión de pedidos muestra Pedido, Estado, Object ID, Producto WooCommerce, Cantidad, Proveedor, ID/SKU del proveedor, Producto proveedor y Compra.
 
-**Nueva campaña** — **[Guarda]** crea una campaña nueva.
+Transporte: checkboxes **Activar gestor propio**, **Solo España**, **Transporte sujeto a impuestos** y **No usar reglas avanzadas si faltan peso o medidas**; campos Nombre que verá el cliente y Zona provisional. **Añadir regla** crea una regla. Cada regla tiene checkbox Activa, Eliminar, Prioridad, Nombre, Destino, límites de subtotal/peso/dimensiones/volumen y coste fijo/por kg/por unidad/gratuidad.
 
-Campos principales:
+## FAQs
 
-- **Nombre**: nombre comercial de la campaña.
-- **Edición**: normalmente el año o identificador de edición.
-- **Tipo**: calendario comercial, táctica/puntual o producto estrella.
-- **Repetición**: no recurrente, anual o nueva edición manual.
-- **Creatividad social**: plantilla utilizada por las publicaciones automáticas de campaña.
-- **Inicio / Fin**: periodo de vigencia.
-- **Campaña habilitada**: permite que el sistema aplique/restaure precios conforme a las fechas.
+Pestañas: **Hubs SEO**, **Categorías**, **Productos**, **Informe**.
 
-Una campaña existente mantiene **Identificador** (`campaign_key`) y **Serie** (`series_key`) como referencias internas estables.
+En edición: selector de elemento, **Nueva FAQ**, Orden, Pregunta, Respuesta, checkbox **Activa** y Guardar/Actualizar.
 
-**Guardar cambios** — **[Modifica]** actualiza la campaña existente. Si cambian las fechas, se validan posibles solapamientos de sus productos con otras campañas.
+En Informe: Buscar, Nivel, Estado, Diagnóstico, Min. renders, Min. aperturas, Orden y **Aplicar filtros**. Incluye KPIs, calidad, diagnóstico editorial, cobertura e interacción. Limpiezas: **Eliminar copias seleccionadas**, **Eliminar todas las copias**, **Eliminar copias del grupo**, **Eliminar seleccionadas** y **Eliminar todas las huérfanas**.
 
-#### Productos de la campaña
+## Estado del servidor
 
-La tabla de productos muestra:
+Pestañas: **Resumen**, **PHP**, **MySQL**, **WordPress**, **Seguridad**, **Servidor**, **WooCommerce**, **Rendimiento**, **Logs**.
 
-- producto y SKU;
-- precio habitual;
-- oferta actual;
-- precio de campaña;
-- estado **Aplicado**;
-- casilla **Quitar**.
+**Ejecutar chequeo completo** [Proceso] guarda un snapshot. **Rotar secreto** [Modifica] exige actualizar la variable SEO_MONITOR_SECRET en GitHub. El resto de tarjetas son diagnósticas.
 
-**Guardar productos y precios** — **[Modifica]** actualiza los precios de campaña y elimina únicamente los productos marcados para quitar.
+## Plugin Validation
 
-Si un producto tenía el precio de campaña aplicado, retirarlo provoca primero la restauración segura de su oferta anterior.
+Pestañas: **Resumen**, **Integridad del código**, **Chequeos avanzados**, **Configuración**.
 
-#### Añadir productos
+Acciones: **Ejecutar validación completa**, **Ejecutar siguiente bloque**, repetir los bloques de auditoría 404, **Reiniciar auditoría**, **Actualizar chequeos pasivos** y **Ejecutar prueba transaccional controlada**. En diagnósticos hay checkbox de autorización para envío automático, **Guardar autorización** y **Enviar ahora el último diagnóstico**.
 
-El catálogo no se carga completo. Utilizar **Buscar por nombre o SKU**.
+## Menu Manager
 
-La búsqueda permite seleccionar varios productos y definir su **Precio campaña**.
+Checkboxes: **Incluir Soluciones**, **Incluir Blog**, **Incluir Dependiente**.
 
-**Añadir seleccionados** — **[Guarda]** añade los productos o actualiza su precio si ya estaban en la campaña.
+Acciones principales: **Previsualizar menú**, **Sincronizar menú creado**, **Activar menú SEO**, **Restaurar menú anterior**.
 
-Los productos variables quedan fuera de esta versión del flujo.
-
-Un mismo producto no puede participar simultáneamente en campañas habilitadas con periodos solapados.
-
-#### Importar / Exportar campañas
-
-La exportación completa admite **JSON** y **CSV** e incluye tanto la campaña como sus productos.
-
-El formato actual distingue registros mediante:
-
-- `record_type=campaign`
-- `record_type=product`
-
-Los registros de producto pueden incluir:
-
-- `campaign_key`;
-- `product_id`;
-- `sku`;
-- `campaign_price`;
-- `position`.
-
-La importación realiza alta/actualización por `campaign_key`.
-
-**Importar / actualizar** — **[Guarda][Modifica]** procesa campañas y productos.
-
-Comportamiento predeterminado:
-
-- crea campañas inexistentes;
-- actualiza campañas existentes;
-- añade productos nuevos;
-- actualiza precio y posición de productos ya asociados;
-- **no elimina** productos que falten en el archivo;
-- **no elimina** campañas ausentes del archivo.
-
-La casilla **Sustituir completamente los productos de las campañas incluidas** cambia este comportamiento: para las campañas que contienen filas de producto en el archivo, los productos no declarados se retiran de la campaña.
-
-El importador mantiene compatibilidad con archivos antiguos que solo contenían calendario. También detecta automáticamente filas de producto antiguas sin `record_type` cuando contienen datos como `product_id`, SKU o `campaign_price`.
-
-La resolución de producto utiliza primero `product_id` y puede utilizar SKU como respaldo.
-
-#### Crear nueva edición
-
-**Crear nueva edición (+1 año)** — **[Guarda]** crea una nueva campaña de la misma serie desplazada un año.
-
-No copia productos ni precios. La nueva edición se completa de forma independiente.
-
-#### Gestión de la campaña
-
-**Vaciar productos** — **[Elimina]** retira todos los productos de la campaña, pero conserva la campaña y su configuración.
-
-Antes de retirar productos con precio aplicado, el sistema intenta restaurar su oferta anterior.
-
-**Eliminar campaña** — **[Elimina]** elimina definitivamente la campaña y sus relaciones con productos.
-
-Antes del borrado:
-
-1. cancela las tareas programadas de aplicación/restauración;
-2. restaura los precios de campaña que sigan aplicados;
-3. elimina las relaciones con productos;
-4. elimina la campaña.
-
-La interfaz solicita confirmación antes de ejecutar estas acciones.
-
-#### Aplicación y restauración de precios
-
-Cuando una campaña habilitada entra en vigor, el sistema guarda una instantánea de la oferta anterior del producto y aplica:
-
-- precio de campaña;
-- fecha de inicio;
-- fecha de finalización.
-
-Al finalizar o deshabilitar la campaña intenta restaurar la oferta anterior.
-
-Como protección, si durante la campaña alguien cambia manualmente el precio y ya no coincide con el precio de campaña, la restauración no pisa ese cambio manual.
-
-#### Recomendación de operación
-
-Para cambios masivos:
-
-1. exportar la campaña actual si se necesita respaldo;
-2. preparar el CSV/JSON;
-3. probar primero en staging;
-4. importar en modo fusión;
-5. revisar productos, precios y fechas;
-6. utilizar **Sustituir completamente** solo cuando el archivo sea deliberadamente la lista definitiva;
-7. promover a producción después de validar el resultado.
-
-
-## 12.6 Data Table
-
-Pestañas:
-
-- Resumen
-- Explorar tablas
-- Exportar / Backup
-- Operaciones
-
-Permite consultar tablas del sistema, filtrar filas, exportar CSV/SQL, crear backups y revisar operaciones.
-
-**Revertir** — utiliza el historial de operaciones cuando existe rollback disponible.
-
-## 12.7 Clean DB
-
-Herramienta de diagnóstico y limpieza.
-
-Incluye controles de integridad para:
-
-- relaciones SEO;
-- nodos sin objeto WordPress activo;
-- duplicados;
-- productos con múltiples ámbitos;
-- jerarquía de categorías;
-- restablecimiento manual de objetos SEO.
-
-Acciones de limpieza deben ejecutarse después de revisar los registros detectados.
-
-También ofrece exportación de BBDD y backup de WordPress o de las tablas SEO System.
-
-## 12.8 Import / Export
-
-Gestiona importaciones, exportaciones, proveedores, recetas, colas y catálogos.
-
-La interfaz depende del tipo de entidad y del proveedor seleccionado.
-
-Regla de uso: **cargar → validar → revisar → ejecutar → comprobar resultado**.
-
-No iniciar dos importaciones incompatibles sobre el mismo conjunto de datos.
-
-## 12.9 Procesos
-
-Pestañas base:
-
-- Procesos
-- Gestor de workers
-
-Otros módulos pueden registrar pestañas adicionales.
-
-El gestor supervisa estado, velocidad y carga de procesos automáticos. Los controles de arrancar, parar, pausar o reanudar actúan sobre el proceso correspondiente, no sobre el catálogo completo.
-
-## 12.10 Logística
-
-Subáreas visibles:
-
-- Gestión de pedidos
-- Transporte
-
-La gestión de pedidos cruza:
-
-- pedido;
-- estado;
-- Object ID;
-- producto WooCommerce;
-- cantidad;
-- proveedor;
-- ID/SKU del proveedor;
-- producto proveedor;
-- compra.
-
-Su finalidad es facilitar la tramitación de compras a proveedor a partir de pedidos WooCommerce.
-
-## 12.11 Conexiones con proveedores
-
-Centraliza credenciales y conexiones reutilizadas por varios módulos.
-
-Incluye actualmente servicios como Cloudflare, Google, GitHub Actions, Amazon y otras conexiones activadas por módulos.
-
-Consultar [Conexiones y credenciales](CONEXIONES-CREDENCIALES.md).
-
-## 12.12 FAQs
-
-Pestañas:
-
-- Hubs SEO
-- Categorías
-- Productos
-- Informe
-
-Funciones principales:
-
-- crear FAQ;
-- editar FAQ;
-- activar/desactivar;
-- ordenar;
-- buscar y filtrar;
-- revisar duplicadas;
-- revisar huérfanas;
-- limpiar copias;
-- analizar cobertura, calidad e interacción.
-
-Acciones destructivas:
-
-- **Eliminar copias seleccionadas**
-- **Eliminar todas las copias**
-- **Eliminar copias del grupo**
-- **Eliminar seleccionadas**
-- **Eliminar todas las huérfanas**
-
-La relación técnica por ID no implica por sí sola que una FAQ esté mal asociada. Las detecciones semánticas deben revisarse antes de reasignar o eliminar.
-
-## 12.13 Estado del servidor
-
-Pestañas:
-
-- Resumen
-- PHP
-- MySQL
-- WordPress
-- Seguridad
-- Servidor
-- WooCommerce
-- Rendimiento
-- Logs
-
-**Ejecutar chequeo completo** — **[Proceso]** guarda una referencia completa y permite calcular tendencia.
-
-**Rotar secreto** — **[Modifica]** el secreto utilizado por el monitor externo y obliga a actualizar el secreto correspondiente en GitHub.
-
-## 12.14 Plugin Validation
-
-Ejecuta comprobaciones internas del plugin. Debe utilizarse como diagnóstico y no como sustituto de una revisión funcional cuando una prueba señala un problema.
-
-## 12.15 Menu Manager
-
-Gestiona elementos de menú administrados por SEO Taxonomy.
-
-Antes de retirar una entrada, comprobar que no sea necesaria para la navegación pública o administrativa.
-
----
+Para añadir elementos hay paneles de Páginas, Entradas, Categorías y Enlaces personalizados con Más reciente / Ver todo / Buscar, checkboxes y botones de añadir. En enlaces personalizados se introducen URL y Texto del enlace.
 
 <!-- SEO-TAXONOMY-MANUAL:Herramientas:END -->

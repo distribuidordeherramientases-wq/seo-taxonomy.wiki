@@ -16,87 +16,26 @@ Acciones principales: **Continuar / actualizar mercado**, **Detener**, **Recalcu
 
 ## Manual operativo
 
-Ojeador analiza el mercado por categorías utilizando Google Shopping y señales internas.
+Ruta: **SEO Taxonomy → Herramientas → Ojeador**
+
+Barra: **Detener**, **Continuar / actualizar mercado** [API/Proceso], **Exportar JSON análisis**.
 
 ## Pestañas
-
-- Análisis y recomendaciones
-- Posición de precio
-- Comparador de productos
-- Operación y consultas
-
-## Análisis y recomendaciones
-
-Resume qué está diciendo el mercado y separa bloqueos operativos de recomendaciones comerciales.
+**Análisis y recomendaciones**, **Posición de precio**, **Comparador de productos**, **Operación y consultas**.
 
 ## Posición de precio
+**Exportar JSON precios**. Filtros Producto, Proveedor, Categoría, Estado de precio, Impresiones mínimas, Orden y Filas; **Aplicar filtros** / **Limpiar productos**.
 
-Clasifica los productos con comparación fiable mediante un semáforo comercial.
+Semáforo: verde = competitivo, amarillo = dentro/cerca del mercado, rojo = poco competitivo; sin color = falta comparable fiable.
 
-Filtros disponibles:
-
-- producto o SKU;
-- proveedor;
-- categoría;
-- estado de precio;
-- impresiones mínimas;
-- orden;
-- filas.
-
-Acciones:
-
-- **Aplicar filtros** — **[Consulta]**
-- **Limpiar productos** — **[Consulta]**
-- **Exportar JSON precios** — **[Exporta]**
-
-Interpretación recomendada:
-
-- **Verde**: precio objetivo competitivo frente al mercado comparable.
-- **Amarillo**: precio dentro o cerca del mercado; puede requerir modulación.
-- **Rojo**: precio objetivo poco competitivo; revisar margen o negociar proveedor.
-- Sin color comercial: falta una comparación suficientemente fiable.
-
-## Comparador de productos
-
-Filtros:
-
-- categoría;
-- producto / marca / modelo;
-- comercio;
-- precio mínimo;
-- precio máximo;
-- rating mínimo;
-- reviews mínimas;
-- orden;
-- filas;
-- solo con descuento.
-
-La tabla muestra categoría, producto, comercio, precio, descuento, rating/reviews, posición y fecha de observación.
+## Comparador
+Filtros Categoría, Producto/marca/modelo, Comercio, Precio min/max, Rating mínimo, Reviews mínimas, Orden, Filas y checkbox **Sólo con descuento**. **Aplicar filtros** / **Limpiar resultados**.
 
 ## Operación y consultas
+Buscador de categoría/consulta, tabla de estado y log.
 
-Incluye:
+Configuración: SerpApi API key, Actualizar cada N horas, Categorías por paso, Reutilizar consulta N horas, Límite mensual local y checkbox **Mantener el mercado actualizado automáticamente**. **Guardar**.
 
-- estado de cada shopping_query;
-- log de consultas;
-- clave SerpApi;
-- intervalo de actualización;
-- categorías por paso;
-- tiempo de reutilización de consulta;
-- límite mensual local;
-- mantenimiento automático.
-
-Acciones:
-
-- **Detener** — **[Proceso]**
-- **Continuar / actualizar mercado** — **[Proceso][API]**
-- **Guardar** — **[Guarda]**
-- **Exportar JSON análisis** — **[Exporta]**
-- **Exportar JSON completo (auditoría)** — **[Exporta]**
-- **Exportar log JSON** — **[Exporta]**
-
-El JSON de análisis debe utilizarse para decisiones; el JSON completo está orientado a auditoría y diagnóstico.
-
----
+Exportaciones: **JSON completo (auditoría)** y **log JSON**.
 
 <!-- SEO-TAXONOMY-MANUAL:Ojeador:END -->
