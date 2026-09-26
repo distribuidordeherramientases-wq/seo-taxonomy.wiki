@@ -20,5 +20,6 @@
   - [[Auditor|Auditor]]
   - [[Solucionador|Solucionador]]
 - [[Conexiones y credenciales|Conexiones-y-credenciales]]
+- [[Marketing]]
 - [[Arquitectura y conceptos|Arquitectura-y-conceptos]]
 - [[Procesos y workers|Procesos-y-workers]]

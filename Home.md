@@ -40,6 +40,7 @@ La Wiki combina una introducción conceptual con un manual operativo actualizado
 
 - [[Manual de uso]]
 - [[Conexiones y credenciales]]
+- [[Marketing]]
 - [[Manual de usuario|Manual-de-usuario]]
 
 Las páginas de Productos, Categorías, Etiquetas, Páginas, Entradas, Imágenes, Informes y Herramientas incluyen ahora un bloque **Manual operativo** con pestañas, botones, filtros, casillas y efectos de las acciones.
