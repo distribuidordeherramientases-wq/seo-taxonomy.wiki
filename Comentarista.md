@@ -10,6 +10,8 @@ La interfaz administrativa no realiza scraping por sí misma.
 
 ## Manual operativo
 
+Ruta: **SEO Taxonomy → Herramientas → Comentarista**
+
 ## Pestañas
 **Registros**, **Cobertura**, **Importar / Exportar**, **JSON**.
 

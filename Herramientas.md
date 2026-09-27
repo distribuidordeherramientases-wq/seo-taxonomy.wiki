@@ -193,4 +193,6 @@ Acciones principales: **Previsualizar menú**, **Sincronizar menú creado**, **A
 
 Para añadir elementos hay paneles de Páginas, Entradas, Categorías y Enlaces personalizados con Más reciente / Ver todo / Buscar, checkboxes y botones de añadir. En enlaces personalizados se introducen URL y Texto del enlace.
 
+- **Comentarista**: gestiona evidencias externas, comentarios, vídeos, publicaciones sociales y enlaces asociados a productos.
+
 <!-- SEO-TAXONOMY-MANUAL:Herramientas:END -->
