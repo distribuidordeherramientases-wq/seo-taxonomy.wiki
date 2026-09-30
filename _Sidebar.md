@@ -41,7 +41,7 @@
   - [[Marketing|Marketing]]
   - [[Import / Export|Import-Export]]
   - [[Facturas y presupuestos|Facturas-y-presupuestos]]
-  - [[Solucionador|Solucionador]]
+  - [[Editor|Solucionador]]
   - [[Ojeador|Ojeador]]
 - [[Comentarista|Comentarista]]
 - [[Conexiones y credenciales|Conexiones-y-credenciales]]
