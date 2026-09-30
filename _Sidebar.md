@@ -31,6 +31,7 @@
 - [[Productos|Productos]]
 - [[Categorías|Categorias]]
 - [[Etiquetas y vocabulario|Etiquetas-y-vocabulario]]
+- [[Clasificador|Clasificador]]
 - [[Páginas|Paginas]]
 - [[Entradas|Entradas]]
 - [[Imágenes|Imagenes]]
