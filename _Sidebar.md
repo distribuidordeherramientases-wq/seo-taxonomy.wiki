@@ -42,6 +42,7 @@
   - [[Import / Export|Import-Export]]
   - [[Facturas y presupuestos|Facturas-y-presupuestos]]
   - [[Solucionador|Solucionador]]
+  - [[Comparador|Comparador]]
   - [[Ojeador|Ojeador]]
 - [[Comentarista|Comentarista]]
 - [[Conexiones y credenciales|Conexiones-y-credenciales]]
