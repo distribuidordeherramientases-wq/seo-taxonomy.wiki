@@ -48,5 +48,6 @@
   - [[Comparador|Comparador]]
   - [[Ojeador|Ojeador]]
 - [[Comentarista|Comentarista]]
+- [[Servicios y tablas|Servicios-y-tablas]]
 - [[Conexiones y credenciales|Conexiones-y-credenciales]]
 <!-- SEO-TAXONOMY-SIDEBAR-MANUAL:END -->
