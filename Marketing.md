@@ -297,7 +297,7 @@ La selección de productos y precios sigue siendo una decisión comercial; el m�
 
 ## Manual operativo
 
-Ruta: **SEO Taxonomy → Herramientas → Marketing**
+Ruta: **TaxoCommerce SEO → Herramientas → Marketing**
 
 ## Pestañas
 **Marketing**, **Campañas**, **Informes**, **Identidad / Cabecera**, **Redes sociales**, **Sitemaps**, **Estilo visual**.

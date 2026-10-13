@@ -13,7 +13,7 @@ Las acciones principales incluyen **Nueva entrada**, **Crear entrada**, **Guarda
 
 ## Manual operativo
 
-Ruta: **SEO Taxonomy → Entradas**
+Ruta: **TaxoCommerce SEO → Entradas**
 
 ## Pestañas
 

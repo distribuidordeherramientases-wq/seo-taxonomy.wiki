@@ -25,7 +25,7 @@ Las categorías no son solo carpetas de WooCommerce: también son nodos SEO y se
 
 ## Manual operativo
 
-Ruta: **SEO Taxonomy → Categorías**
+Ruta: **TaxoCommerce SEO → Categorías**
 
 ## Pestañas
 
@@ -97,7 +97,7 @@ Tabla:
 
 ## Equilibrar categorías desde Auditor
 
-Ruta: **SEO Taxonomy → Contenidos → Auditor → Equilibrar categorías**.
+Ruta: **TaxoCommerce SEO → Contenidos → Auditor → Equilibrar categorías**.
 
 La vista separa dos niveles:
 

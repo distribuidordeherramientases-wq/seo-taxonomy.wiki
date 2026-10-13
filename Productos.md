@@ -40,7 +40,7 @@ Productos alimenta Dependiente, Auditor, Ojeador, Clasificador, informes y proce
 
 ## Manual operativo
 
-Ruta: **SEO Taxonomy → Productos**
+Ruta: **TaxoCommerce SEO → Productos**
 
 ## Pestañas
 

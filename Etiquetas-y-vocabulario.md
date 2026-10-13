@@ -130,7 +130,7 @@ Relaciona la taxonomía propia con la clasificación utilizada por Google. La ap
 
 ## Manual operativo
 
-Ruta: **SEO Taxonomy → Etiquetas**
+Ruta: **TaxoCommerce SEO → Etiquetas**
 
 La pantalla concentra la semántica canónica y los atributos técnicos.
 

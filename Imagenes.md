@@ -15,7 +15,7 @@ Las operaciones de borrado requieren especial precaución porque pueden ser dest
 
 ## Manual operativo
 
-Ruta: **SEO Taxonomy → Imágenes**
+Ruta: **TaxoCommerce SEO → Imágenes**
 
 ## Pestañas
 
