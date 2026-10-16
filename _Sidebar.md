@@ -49,5 +49,6 @@
   - [[Ojeador|Ojeador]]
 - [[Comentarista|Comentarista]]
 - [[Servicios y tablas|Servicios-y-tablas]]
+- [[Categorías multidioma|Categorias-multidioma]]
 - [[Conexiones y credenciales|Conexiones-y-credenciales]]
 <!-- SEO-TAXONOMY-SIDEBAR-MANUAL:END -->
